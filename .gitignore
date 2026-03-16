@@ -1,0 +1,24 @@
+# Maven build directory (where compiled code goes)
+target/
+
+# Eclipse-specific files (the ones we talked about)
+.project
+.classpath
+.factorypath
+.settings/
+test-output/
+
+# IntelliJ IDEA-specific files
+.idea/
+*.iml
+*.iws
+
+# VS Code-specific files
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
